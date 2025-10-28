@@ -1,0 +1,240 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|c:\\users\\diego\\onedrive\\documentos\\topicos proyectos\\tarea-3-unidad-4\\tarea-3-unidad-4\\backend\\clsdaoproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|solutionrelative:tarea-3-unidad-4\\backend\\clsdaoproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\tarea-3-unidad-4\\frontend\\frmdescontinuar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|solutionrelative:tarea-3-unidad-4\\frontend\\frmdescontinuar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\tarea-3-unidad-4\\frontend\\frmdescontinuar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|solutionrelative:tarea-3-unidad-4\\frontend\\frmdescontinuar.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\tarea-3-unidad-4\\frontend\\frmregistraproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|solutionrelative:tarea-3-unidad-4\\frontend\\frmregistraproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|c:\\users\\diego\\onedrive\\documentos\\topicos proyectos\\tarea-3-unidad-4\\tarea-3-unidad-4\\frontend\\frmregistraproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|solutionrelative:tarea-3-unidad-4\\frontend\\frmregistraproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\tarea-3-unidad-4\\frontend\\frmmostrarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|solutionrelative:tarea-3-unidad-4\\frontend\\frmmostrarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\tarea-3-unidad-4\\frontend\\frmmostrarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|solutionrelative:tarea-3-unidad-4\\frontend\\frmmostrarproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\tarea-3-unidad-4\\frontend\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|solutionrelative:tarea-3-unidad-4\\frontend\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\tarea-3-unidad-4\\frontend\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|solutionrelative:tarea-3-unidad-4\\frontend\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\tarea-3-unidad-4\\pojo\\clsproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|solutionrelative:tarea-3-unidad-4\\pojo\\clsproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\tarea-3-unidad-4\\frontend\\frmmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|solutionrelative:tarea-3-unidad-4\\frontend\\frmmenu.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\tarea-3-unidad-4\\frontend\\frmregistraproducto.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|solutionrelative:tarea-3-unidad-4\\frontend\\frmregistraproducto.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\tarea-3-unidad-4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5682048B-0A94-4F16-B4A9-914CC23D6477}|Tarea-3-Unidad-4\\Tarea-3-Unidad-4.csproj|solutionrelative:tarea-3-unidad-4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "frmRegistraProducto.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmRegistraProducto.cs",
+              "RelativeDocumentMoniker": "Tarea-3-Unidad-4\\Frontend\\frmRegistraProducto.cs",
+              "ToolTip": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmRegistraProducto.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Tarea-3-Unidad-4\\Frontend\\frmRegistraProducto.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T20:44:39.598Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmRegistraProducto.cs",
+              "DocumentMoniker": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmRegistraProducto.cs",
+              "RelativeDocumentMoniker": "Tarea-3-Unidad-4\\Frontend\\frmRegistraProducto.cs",
+              "ToolTip": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmRegistraProducto.cs",
+              "RelativeToolTip": "Tarea-3-Unidad-4\\Frontend\\frmRegistraProducto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKQAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T01:29:41.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmDescontinuar.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmDescontinuar.cs",
+              "RelativeDocumentMoniker": "Tarea-3-Unidad-4\\Frontend\\frmDescontinuar.cs",
+              "ToolTip": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmDescontinuar.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Tarea-3-Unidad-4\\Frontend\\frmDescontinuar.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T20:44:56.497Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmDescontinuar.cs",
+              "DocumentMoniker": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmDescontinuar.cs",
+              "RelativeDocumentMoniker": "Tarea-3-Unidad-4\\Frontend\\frmDescontinuar.cs",
+              "ToolTip": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmDescontinuar.cs",
+              "RelativeToolTip": "Tarea-3-Unidad-4\\Frontend\\frmDescontinuar.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAIAwwJsAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T18:52:15.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "clsDaoProductos.cs",
+              "DocumentMoniker": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Backend\\clsDaoProductos.cs",
+              "RelativeDocumentMoniker": "Tarea-3-Unidad-4\\Backend\\clsDaoProductos.cs",
+              "ToolTip": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Backend\\clsDaoProductos.cs",
+              "RelativeToolTip": "Tarea-3-Unidad-4\\Backend\\clsDaoProductos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-28T01:36:20.274Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmMostrarProducto.cs",
+              "DocumentMoniker": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmMostrarProducto.cs",
+              "RelativeDocumentMoniker": "Tarea-3-Unidad-4\\Frontend\\frmMostrarProducto.cs",
+              "ToolTip": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmMostrarProducto.cs",
+              "RelativeToolTip": "Tarea-3-Unidad-4\\Frontend\\frmMostrarProducto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAADoAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T20:48:55.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "frmMostrarProducto.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmMostrarProducto.cs",
+              "RelativeDocumentMoniker": "Tarea-3-Unidad-4\\Frontend\\frmMostrarProducto.cs",
+              "ToolTip": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmMostrarProducto.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Tarea-3-Unidad-4\\Frontend\\frmMostrarProducto.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T20:45:14.103Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmMenu.cs",
+              "DocumentMoniker": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmMenu.cs",
+              "RelativeDocumentMoniker": "Tarea-3-Unidad-4\\Frontend\\frmMenu.cs",
+              "ToolTip": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmMenu.cs*",
+              "RelativeToolTip": "Tarea-3-Unidad-4\\Frontend\\frmMenu.cs*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAFUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T18:36:18.591Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "frmMenu.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmMenu.cs",
+              "RelativeDocumentMoniker": "Tarea-3-Unidad-4\\Frontend\\frmMenu.cs",
+              "ToolTip": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmMenu.cs [Dise\u00F1o]*",
+              "RelativeToolTip": "Tarea-3-Unidad-4\\Frontend\\frmMenu.cs [Dise\u00F1o]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T20:44:23.428Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "clsProducto.cs",
+              "DocumentMoniker": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Pojo\\clsProducto.cs",
+              "RelativeDocumentMoniker": "Tarea-3-Unidad-4\\Pojo\\clsProducto.cs",
+              "ToolTip": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Pojo\\clsProducto.cs",
+              "RelativeToolTip": "Tarea-3-Unidad-4\\Pojo\\clsProducto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBIAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T18:23:07.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmMenu.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmMenu.Designer.cs",
+              "RelativeDocumentMoniker": "Tarea-3-Unidad-4\\Frontend\\frmMenu.Designer.cs",
+              "ToolTip": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmMenu.Designer.cs*",
+              "RelativeToolTip": "Tarea-3-Unidad-4\\Frontend\\frmMenu.Designer.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T02:17:13.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "frmRegistraProducto.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmRegistraProducto.Designer.cs",
+              "RelativeDocumentMoniker": "Tarea-3-Unidad-4\\Frontend\\frmRegistraProducto.Designer.cs",
+              "ToolTip": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Frontend\\frmRegistraProducto.Designer.cs",
+              "RelativeToolTip": "Tarea-3-Unidad-4\\Frontend\\frmRegistraProducto.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEsBAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-27T01:03:51.091Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Program.cs",
+              "RelativeDocumentMoniker": "Tarea-3-Unidad-4\\Program.cs",
+              "ToolTip": "C:\\Users\\diego\\OneDrive\\Documentos\\Topicos Proyectos\\Tarea-3-Unidad-4\\Tarea-3-Unidad-4\\Program.cs",
+              "RelativeToolTip": "Tarea-3-Unidad-4\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T20:49:31.851Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
